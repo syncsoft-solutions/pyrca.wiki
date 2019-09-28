@@ -1,5 +1,3 @@
-# Roadmap
-
 This roadmap shows the planned release contents of the library.
 
 #### v0.1.x
