@@ -1,4 +1,4 @@
 # pyrca
 Welcome to the pyrca wiki!
 
-[Mindmap](../Mindmap)
+[Mindmap](https://github.com/syncsoft-solutions/pyrca/wiki/Mindmap)
